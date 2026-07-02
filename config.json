@@ -1,0 +1,10 @@
+{
+  "broker": "158.180.44.197",
+  "port": 1883,
+  "username": "bobm",
+  "password": "letmein",
+  "group": "gruppe_test",
+  "base_topic": "aut/SoSe26",
+  "csv_path": "data/mqtt_data.csv",
+  "tinydb_path": "data/tinydb.json"
+}

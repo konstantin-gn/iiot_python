@@ -1,0 +1,11 @@
+features,number_of_features,mse,r2,intercept,coefficients
+fill_1 + fill_2 + fill_3 + temperature + vibration_rms,5,0.5712,0.9067,-20.5131,"fill_1=1.0816, fill_2=1.1809, fill_3=1.3254, temperature=0.2507, vibration_rms=0.4705"
+fill_1 + fill_2 + fill_3 + temperature,4,0.5905,0.9035,-21.2115,"fill_1=1.0849, fill_2=1.1930, fill_3=1.3372, temperature=0.2438"
+fill_1 + fill_2 + fill_3 + vibration_rms,4,0.6819,0.8886,-11.2276,"fill_1=1.0450, fill_2=1.1425, fill_3=1.3327, vibration_rms=0.0315"
+fill_1 + fill_2 + fill_3,3,0.6834,0.8883,-11.293,"fill_1=1.0453, fill_2=1.1434, fill_3=1.3335"
+fill_1 + fill_2,2,1.809,0.7044,40.4807,"fill_1=1.0634, fill_2=1.1332"
+fill_1,1,4.0918,0.3315,99.8446,fill_1=0.7639
+fill_3,1,5.0872,0.1688,77.6802,fill_3=1.3468
+fill_2,1,5.2884,0.136,107.3953,fill_2=0.5463
+vibration_rms,1,5.5227,0.0977,126.5439,vibration_rms=7.6594
+temperature,1,6.7235,-0.0985,134.1104,temperature=-0.1532
